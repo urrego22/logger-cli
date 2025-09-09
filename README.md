@@ -5,3 +5,5 @@ mostrar mensajes en consola con colores y estilos
 tambien medimos el tiempo con console.time y console.timeEnd y la visualizacion de tablas con console.table.
 
 // tambien clonamos el repositorio con git clone y nuestra url que esto ya lo habias aprendido en un proyecto anterio.
+
+//Sara Garcia Urrego
